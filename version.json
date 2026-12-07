@@ -1,0 +1,15 @@
+{
+    "version":  "1.5.7",
+    "build":  17,
+    "release_date":  "2026-12-07",
+    "title":  "iSecure EduMaster CCE Pro v1.5.7",
+    "changelog":  "- Added offline-first dual sync with persistent local queue and automatic background cloud flush on Windows and Android.\n- Improved desktop Windows and mobile Android responsive layouts across all screens with zero overflow.\n- Removed backend database vendor disclosures from all user-facing UI screens and masked cloud credential inputs.\n- Updated Android student experience to Vidyarthi v Palak App branding with structured Semester-wise Attendance report tables.",
+    "download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
+    "android_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.5.7/iSecure-EduMaster-CCE-Pro-v1.5.7-Android.apk",
+    "windows_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.5.7/iSecure-EduMaster-CCE-Pro-v1.5.7-Windows.zip",
+    "android_size_bytes":  71423585,
+    "windows_size_bytes":  19100844,
+    "android_sha256":  "709b078194134b3aaf901fd830093a57d35ecef11db725671a9fe517c5b33b47",
+    "windows_sha256":  "506917e36a57b83d03be71e008ea805ebb84ffab33f0dcfcfb1c632f623c225a",
+    "is_mandatory":  false
+}
