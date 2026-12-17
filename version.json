@@ -3,13 +3,13 @@
     "build":  25,
     "release_date":  "2026-12-18",
     "title":  "iSecure EduMaster CCE Pro v1.6.5",
-    "changelog":  "- Fixed Email OTP delivery pipeline and simplified OTP login button label to OTP à¤ªà¤¾à¤ à¤µà¤¾.\n- Added Batch 15-Video Serial Uploader with natural number-wise ordering, serial reordering, retry, and numbered vertical lesson list.\n- Handled YouTube daily upload limit (status 400) with friendly guidance, URL path fix, and one-click Direct Cloud Storage fallback with \u003e50 MB auto-compression.\n- Added Windows-only Course Banner upload, cloud sync (banner_url), and shared banner course cards across Windows \u0026 Android (banner editing blocked on Android).",
+    "changelog":  "- Fixed Email OTP delivery pipeline and simplified OTP login button label to Send OTP / OTP Pathva.\n- Added Batch 15-Video Serial Uploader with natural number-wise ordering, serial reordering, retry, and numbered vertical lesson list.\n- Handled YouTube daily upload limit (status 400) with friendly guidance, URL path fix, and one-click Direct Cloud Storage fallback with \u003e50 MB auto-compression.\n- Added Windows-only Course Banner upload, cloud sync (banner_url), and shared banner course cards across Windows \u0026 Android (banner editing blocked on Android).",
     "download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
     "android_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.5/iSecure-EduMaster-CCE-Pro-v1.6.5-Android.apk",
     "windows_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.5/iSecure-EduMaster-CCE-Pro-v1.6.5-Windows.zip",
     "android_size_bytes":  78762370,
     "windows_size_bytes":  20441166,
     "android_sha256":  "1ef7e32d4634cf32a3d2968cb47b8e300a5df085eb82f9db784a18e3f8611735",
-    "windows_sha256":  "27969d5ad9ebbd3254efc42c0896a53f82fdb0fc3abf090380051c3942aa2cb1",
+    "windows_sha256":  "6a90ee9daec9d56801cc325b12d590b8f63e4fe73652ae480c7e62a2770a1d9f",
     "is_mandatory":  false
 }
