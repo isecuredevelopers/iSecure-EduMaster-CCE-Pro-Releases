@@ -1,15 +1,15 @@
 {
-    "version": "1.6.8",
-    "build": 28,
-    "release_date": "2026-12-30",
-    "title": "iSecure EduMaster CCE Pro v1.6.8",
-    "changelog": "- Added full 352-PDF primary exam archive (Std 1-7) with offline Marathi+English OCR segmentation: 8,327 clean student-ready questions (7,651 individual header-free strips, 1,076 OCR-processed, 117 teacher marks/blueprint/instruction sheets auto-filtered).\n- Reclassified 726 4-option NAS/Scholarship/exam questions as MCQs and expanded 826 multi-item questions with dynamic add/remove rows (up to 30 sub-items) and multi-MCQ matrix solver.\n- Added Answer Key store (65 verified embedded Scholarship PDF keys + cloud public.exam_answer_keys + offline cache) and ExamAutoAnalyzer with Devanagari/English digit normalization, partial sub-item marks, one-click teacher re-grading, and friendly pending-review status (no false red fail).\n- Added Homework Question Picker (with zoomable question preview), auto-completion on student submit, live student scores/remarks on homework cards, and teacher grading view for all 11 question types.\n- Added global offline+online hybrid Marathi Phonetic Keyboard (TextFieldTapRegion click-to-select chips, prefix school dictionary, Alt+M Windows toggle, Marathi digits, automatic Password/Email/GR/URL safety).\n- Disabled unwanted mouse hover/scroll zoom on question images in Windows software while keeping Android pinch-to-zoom.\n- Fixed Windows NuGet & CMake CMP0175 warnings and removed dashboard live course report card.",
-    "download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
-    "android_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.8/iSecure-EduMaster-CCE-Pro-v1.6.8-Android.apk",
-    "windows_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.8/iSecure-EduMaster-CCE-Pro-v1.6.8-Windows.zip",
-    "android_size_bytes": 80866719,
-    "windows_size_bytes": 20730187,
-    "android_sha256": "55fb0682b3d2dc44637c0b8115825d6fd4913f957914016d56b350e3ce3ee035",
-    "windows_sha256": "c6385ddc1310de50328a529352f5f1bc457b1bb98247c3f5319dc2d109183a80",
-    "is_mandatory": false
+  "version": "1.6.9",
+  "build": 29,
+  "release_date": "2026-12-30",
+  "title": "iSecure EduMaster CCE Pro v1.6.9",
+  "changelog": "- Fixed Android exam drawing pad scrolling issue: single-finger vertical/diagonal strokes now draw immediately without scrolling the page (EagerGestureRecognizer + single-pointer Listener + parent scroll lock), added Draw/Scroll toolbar toggle for tall A4 papers, single-tap dots, palm rejection, and RepaintBoundary smoothness while keeping teacher read-only review fully scrollable.\n- Overhauled A4 Progress Card PDF printing using HarfBuzz/Skia rasterization (PrintableProgressCard): crisp Devanagari shaping with zero broken conjuncts, double navy/gold border, student bio grid, full 9-column marks table with colored grade badges, remarks, attendance/height/weight cards, annual result banner, CCE grade legend, and 3 signature boxes.\n- Fixed Progress Card mobile preview clipping for Term 2 grade column and shortened mobile AppBar title.",
+  "download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
+  "android_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.9/iSecure-EduMaster-CCE-Pro-v1.6.9-Android.apk",
+  "windows_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.9/iSecure-EduMaster-CCE-Pro-v1.6.9-Windows.zip",
+  "android_size_bytes": 80981767,
+  "windows_size_bytes": 20751965,
+  "android_sha256": "11f0c4a3fe17f750411d7f828679a23b2baea0e659a84efc2f70774d2d0d074f",
+  "windows_sha256": "fddd7138f8643488d9a75a6435fe22a3e2ae6ddf8718b7c70e7cc83a02d9668d",
+  "is_mandatory": false
 }
