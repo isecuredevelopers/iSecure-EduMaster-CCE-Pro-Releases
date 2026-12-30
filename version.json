@@ -1,15 +1,15 @@
 {
-    "version":  "1.6.7",
-    "build":  27,
-    "release_date":  "2026-12-30",
-    "title":  "iSecure EduMaster CCE Pro v1.6.7",
-    "changelog":  "- Fixed live Android-to-Windows video course progress report: deduplicated cross-year student records, merged partial and completed lesson progress, added live activity feed, auto-selected active courses, 15s background refresh, status filters, expandable per-lesson breakdown, and immediate watch-progress flush on pause/exit.\n- Added class-wise & subject-wise digital question paper bank (30 Std 1-7 papers: FA-1/SA-1/FA-2/SA-2/NAS/Scholarship) with full in-app solver and teacher descriptive grading.\n- Added bilingual Marathi-narrated English course scenes, TTS voice channel, and per-lesson interactive activities.\n- Standardized Marathi class ordinals (1 li to 7 vi) across exam, e-learning, and course views.\n- Removed legacy Hello English Hub and default restore actions.",
-    "download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
-    "android_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.7/iSecure-EduMaster-CCE-Pro-v1.6.7-Android.apk",
-    "windows_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.7/iSecure-EduMaster-CCE-Pro-v1.6.7-Windows.zip",
-    "android_size_bytes":  79419086,
-    "windows_size_bytes":  20548872,
-    "android_sha256":  "446c017bed7d0a9040d385d18fd551f1fa7c9e38553b7acc73ac0b068e9489f8",
-    "windows_sha256":  "94d90f011fd8b7d0844021b276c5284871311df8200a02141a58579d9eadb3f2",
-    "is_mandatory":  false
+    "version": "1.6.8",
+    "build": 28,
+    "release_date": "2026-12-30",
+    "title": "iSecure EduMaster CCE Pro v1.6.8",
+    "changelog": "- Added full 352-PDF primary exam archive (Std 1-7) with offline Marathi+English OCR segmentation: 8,327 clean student-ready questions (7,651 individual header-free strips, 1,076 OCR-processed, 117 teacher marks/blueprint/instruction sheets auto-filtered).\n- Reclassified 726 4-option NAS/Scholarship/exam questions as MCQs and expanded 826 multi-item questions with dynamic add/remove rows (up to 30 sub-items) and multi-MCQ matrix solver.\n- Added Answer Key store (65 verified embedded Scholarship PDF keys + cloud public.exam_answer_keys + offline cache) and ExamAutoAnalyzer with Devanagari/English digit normalization, partial sub-item marks, one-click teacher re-grading, and friendly pending-review status (no false red fail).\n- Added Homework Question Picker (with zoomable question preview), auto-completion on student submit, live student scores/remarks on homework cards, and teacher grading view for all 11 question types.\n- Added global offline+online hybrid Marathi Phonetic Keyboard (TextFieldTapRegion click-to-select chips, prefix school dictionary, Alt+M Windows toggle, Marathi digits, automatic Password/Email/GR/URL safety).\n- Disabled unwanted mouse hover/scroll zoom on question images in Windows software while keeping Android pinch-to-zoom.\n- Fixed Windows NuGet & CMake CMP0175 warnings and removed dashboard live course report card.",
+    "download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
+    "android_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.8/iSecure-EduMaster-CCE-Pro-v1.6.8-Android.apk",
+    "windows_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.8/iSecure-EduMaster-CCE-Pro-v1.6.8-Windows.zip",
+    "android_size_bytes": 80866719,
+    "windows_size_bytes": 20730187,
+    "android_sha256": "55fb0682b3d2dc44637c0b8115825d6fd4913f957914016d56b350e3ce3ee035",
+    "windows_sha256": "c6385ddc1310de50328a529352f5f1bc457b1bb98247c3f5319dc2d109183a80",
+    "is_mandatory": false
 }
