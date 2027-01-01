@@ -1,15 +1,15 @@
 {
-  "version": "1.6.10",
-  "build": 30,
-  "release_date": "2026-12-30",
-  "title": "iSecure EduMaster CCE Pro v1.6.10",
-  "changelog": "- Added dedicated offline Marathi LO सराव (Learning Outcome Practice) tab for Std 5-7 (DIET Nanded: 34 LO groups, 328 verified Unicode MCQs with passages, TTS, answer keys, mastery tracking, mixed 15-question quiz, 1-click teacher homework assign, and weak-LO analytics).\n- Upgraded ExamPlayerScreen to industry-grade CBT experience: Mark for Review (पुनर्विचार खूण) with 4-state live palette counts, Clear Response (निवड रद्द करा), hybrid pure-text vs source-image toggle (मूळ प्रश्नपत्रिका पहा), Auto-Next MCQ toggle (स्वयं-पुढे), Jump to Next Unanswered (पुढील बाकी), and hardware keyboard shortcuts (1-4/A-D, arrows, R).\n- Added structured exam_questions_text.json (508 questions across 59 papers: 240 spotless pure-English PDF + 268 Marathi Scholarship/NAS OCR review-flagged questions with 144 4-option MCQs; OCR items always retain cropped images for verification).\n- Added per-question fast-solve tools: ExamFastSolveBar (1-tap Marathi digits/math/language tokens with next-row jump) and 1-tap match_pairs chip matrix synced with text boxes using stable controllers.\n- Fixed PdfExamImporterDialog ready counts against all 352 bundled archive papers with टेक्स्ट तयार / पडताळणी बाकी badges and direct सोडून पहा / संपादित करा actions, plus fixed narrow-mobile overflow in HomeworkExamManagementScreen.",
-  "download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
-  "android_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.10/iSecure-EduMaster-CCE-Pro-v1.6.10-Android.apk",
-  "windows_download_url": "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.10/iSecure-EduMaster-CCE-Pro-v1.6.10-Windows.zip",
-  "android_size_bytes": 81438340,
-  "windows_size_bytes": 20877425,
-  "android_sha256": "bc56d1b3cd6782c6da63f25428592df57333d4a0b3143965eb219d96cb9327f7",
-  "windows_sha256": "31001c1e384dc62da95e699bce114691b25cd281a7e405dc436f2d765421c715",
-  "is_mandatory": false
+    "version":  "1.6.12",
+    "build":  32,
+    "release_date":  "2027-01-02",
+    "title":  "iSecure EduMaster CCE Pro v1.6.12",
+    "changelog":  "- Improved Android Student \u0026 Parent UI/UX: Navy-to-Royal-Blue profile header with initial avatar, joyful Indigo-Violet dashboard hero, colorful 2x2 quick-action tiles, status color stripes on Homework \u0026 Exam cards, course completion progress bar with 1-tap filter reset, refined bottom navigation bar, and Exam Player timer warnings (amber \u003c3 min, red \u003c1 min).\n- Added 12 crisp B\u0026W vector coloring stencils (flower, house, mango, apple, tree, fish, kite, sun, umbrella, boat, butterfly, star \u0026 moon) with longest-keyword-first Marathi/English matching and stencil JSON persistence so teachers view exact student artwork.\n- Added oral recording cloud upload + teacher playback (playbackCompleted event fix), multi-character tracing persistence (tracing_multi), global sync status strip, Windows Esc back navigation, batch class progress-card PDF + share button, Dashboard Action Hub, Marks search/class stats/live maxMarks warning/Undo, and Students sort/incomplete filter/bulk multi-select actions.\n- Added Attendance low-attendance (\u003c75%) filter, bulk-fill month dialog, CSV export, mobile overflow menu, OCR review queue with interactive Edit \u0026 Approve (offline persisted), exam weak-question analytics \u0026 CSV export, pull-to-refresh across all portal tabs, due-date alerts, motivation strip, and username-only Remember Me.\n- Code hygiene \u0026 audit: cleaned 41 empty Dart catch blocks, migrated 242 deprecated withOpacity calls to withValues(alpha:), added 7 image errorBuilders, made 9 dialogs responsive for narrow screens, removed unused isecure_logo.png \u0026 optimized app assets (~1.75 MB saved), added dark-mode theme tokens, and verified 0 analyzer issues \u0026 241/241 passing tests.",
+    "download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/latest",
+    "android_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.12/iSecure-EduMaster-CCE-Pro-v1.6.12-Android.apk",
+    "windows_download_url":  "https://github.com/isecuredevelopers/iSecure-EduMaster-CCE-Pro-Releases/releases/download/v1.6.12/iSecure-EduMaster-CCE-Pro-v1.6.12-Windows.zip",
+    "android_size_bytes":  81616422,
+    "windows_size_bytes":  19497666,
+    "android_sha256":  "12afaee0cd27efeb6ec913edf35d8bba5d5e7745bc61256b4ba94c4eefee2afc",
+    "windows_sha256":  "4da93485c88c627426bf39464d95d8108370ca6794cd2ae1f3ba70f18cdff37e",
+    "is_mandatory":  false
 }
